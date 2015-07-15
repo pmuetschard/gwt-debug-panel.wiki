@@ -1,6 +1,6 @@
 # Debug Panel for GWT #
 
-The primary intent of the Debug Panel for the [Google Web Toolkit](http://code.google.com/webtoolkit/) (GWT) is to provide the developer of a GWT application performance data about the application as well as tools to debug the client side application code.
+The primary intent of the Debug Panel for the [Google Web Toolkit](http://www.gwtproject.org/) (GWT) is to provide the developer of a GWT application performance data about the application as well as tools to debug the client side application code.
 
 Once a GWT application is deployed, the client side code is run, well, on the client. This means that the developer no longer has control over the execution environment, which makes it difficult to find and diagnose problems in the application. The Debug Panel allows the developer of a GWT (version 1.6+) application to run the application in the client environment and get runtime data that will help diagnose the application.
 
@@ -11,10 +11,10 @@ The Debug Panel is useful in these various aspect and stages of the development 
   * **Manual Testing**: The Debug Panel will allow a human tester to interact with the environment (e.g. the cookies) to simulate different scenarios.
   * **Production**: the Debug Panel can be safely included in the production code and will allow the developer to diagnose the running application from within the client environment.
 
-### [Getting Started](GettingStarted.md) ###
+### [[Getting Started|Getting-Started]] ###
 Get started in using the Debug Panel in your GWT application. Learn how to correctly integrate it in your application and how to configure it to meet your needs.
 
-### [Building the Source](BuildingTheSource.md) ###
+### [[Building the Source|Building-the-Source]] ###
 Instruction on how to check out the source code and build the project's distributable either from the command line or from within Eclipse.
 
 ### [Check Out the Example](http://gwt-debug-panel.googlecode.com/svn/example/app.html) ###
